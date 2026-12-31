@@ -1,33 +1,13 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Trick. I build tools for video and audio." width="100%"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=56&duration=800&pause=99999999&color=f5f5f5&center=true&vCenter=true&width=800&height=110&lines=%3E_Trick" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=56&duration=800&pause=99999999&color=1f2328&center=true&vCenter=true&width=800&height=110&lines=%3E_Trick" alt="Trick" />
-</picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/rust-dark.svg"><img src="assets/rust-light.svg" alt="Rust"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cpp-dark.svg"><img src="assets/cpp-light.svg" alt="C++"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/python-dark.svg"><img src="assets/python-light.svg" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/java-dark.svg"><img src="assets/java-light.svg" alt="Java"></picture>
+</p>
 
-<samp>I build tools for video and audio.</samp>
-
-<br>
-
-<img src="https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
-<img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
-<img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-<img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
-
-<br><br>
-
-<samp><b><a href="https://github.com/Trick230/Synmux">Synmux</a></b></samp>
-<br>
-Convert, restore, AI-upscale and remux video, one file or a whole folder.
-<br>
-<sub>Rust · GPUI · TensorRT</sub>
-
-<br>
-
-<samp><b><a href="https://github.com/Trick230/LosslessSync">LosslessSync</a></b></samp>
-<br>
-Fits a TV dub to the Blu-ray by itself, usually to within a millisecond.
-<br>
-<sub>Python · Rust · DSP</sub>
-
-</div>
+<p>
+<a href="https://github.com/Trick230/Synmux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/synmux-dark.svg"><img src="assets/synmux-light.svg" alt="Synmux: converts, restores, AI-upscales and remuxes video, a file or a whole folder. Rust." width="49%"></picture></a>
+<a href="https://github.com/Trick230/LosslessSync"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/losslesssync-dark.svg"><img src="assets/losslesssync-light.svg" alt="LosslessSync: fits a TV dub to the Blu-ray by itself, usually to within a millisecond. Python and Rust." width="49%"></picture></a>
+</p>
