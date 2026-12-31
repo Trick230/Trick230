@@ -1,30 +1,33 @@
+<div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=44&duration=800&pause=99999999&color=f5f5f5&vCenter=true&width=400&height=70&lines=%3E_Trick" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=44&duration=800&pause=99999999&color=1f2328&vCenter=true&width=400&height=70&lines=%3E_Trick" alt="Trick" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=56&duration=800&pause=99999999&color=f5f5f5&center=true&vCenter=true&width=800&height=110&lines=%3E_Trick" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=56&duration=800&pause=99999999&color=1f2328&center=true&vCenter=true&width=800&height=110&lines=%3E_Trick" alt="Trick" />
 </picture>
 
-I build fast desktop tools for video and audio.
+<samp>I build tools for video and audio.</samp>
 
-### [LosslessSync](https://github.com/Trick230/LosslessSync)
+<br>
 
-Takes the dub from a TV recording and fits it to the Blu-ray, on its own: speed, ad breaks and cut scenes included.
+<img src="https://img.shields.io/badge/Rust-161b22?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
+<img src="https://img.shields.io/badge/C%2B%2B-161b22?style=for-the-badge&logo=cplusplus&logoColor=659AD2" alt="C++" />
+<img src="https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
+<img src="https://img.shields.io/badge/Java-161b22?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
 
-- **Under 0.1 ms** median error on real TV episodes
-- A 22-minute episode in **about 30 seconds**
-- Matches the music and effects, so it works with any language
+<br><br>
 
-`Python` `Rust` `DSP`
+<samp><b><a href="https://github.com/Trick230/Synmux">Synmux</a></b></samp>
+<br>
+Convert, restore, AI-upscale and remux video, one file or a whole folder.
+<br>
+<sub>Rust · GPUI · TensorRT</sub>
 
-### [Synmux](https://github.com/Trick230/Synmux)
+<br>
 
-One window to convert, restore, AI-upscale and remux video, from a single file to a whole folder.
+<samp><b><a href="https://github.com/Trick230/LosslessSync">LosslessSync</a></b></samp>
+<br>
+Fits a TV dub to the Blu-ray by itself, usually to within a millisecond.
+<br>
+<sub>Python · Rust · DSP</sub>
 
-- H.264, HEVC and AV1, on the **CPU or the graphics card**
-- Keeps **HDR10+ and Dolby Vision**
-- Checks every finished file, so a broken video never passes as done
-
-`Rust` `GPUI` `TensorRT`
-
----
-
-**Rust** · **C++** · **Python** · **Java**
+</div>
